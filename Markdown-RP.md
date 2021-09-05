@@ -1,3 +1,13 @@
+[Markdown 73](#Markdown-Practice)
+
+[How to create a table](#How-to-create-a-table)
+
+[How to upload an image](#How-to-upload-an-image)
+
+[How to link an email address to a website](#How-to-link-an-email-address-to-a-website)
+
+
+
 # Markdown 73
 
 We are going to learn 
@@ -5,7 +15,7 @@ We are going to learn
 * How to create a table
 * How to upload an image 
 * How to link an email address to a website 
-* How to create table of contents
+* How to create a table of contents
 
 
 ## How to create a table
